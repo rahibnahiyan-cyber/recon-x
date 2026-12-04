@@ -1,8 +1,9 @@
 import socket
 import pyfiglet
+import termcolor
 
 # Set banner
-banner = pyfiglet.figlet_format("IP CHECK")
+banner = termcolor.colored(pyfiglet.figlet_format("IP CHECK"), "blue")
 print(banner)
 
 # Domain to IP Convert
