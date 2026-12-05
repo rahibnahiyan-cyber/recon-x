@@ -1,2 +1,2 @@
-# ip-check
-This is a netwarking tools like nmap.
+# RECON-X
+This is a network recon tool.
